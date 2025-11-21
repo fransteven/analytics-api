@@ -1,0 +1,43 @@
+# --- Python General ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# --- Entornos Virtuales (IMPORTANTE) ---
+# Esto evita subir la carpeta 'venv' que tienes en Windows
+venv/
+.venv/
+env/
+.env/
+
+# --- Variables de Entorno y Secretos ---
+# Fundamental para FastAPI: nunca subas tus claves API o credenciales de BD
+.env
+.env.prod
+.env.dev
+.env.local
+
+# --- Base de Datos (SQLAlchemy / SQLModel) ---
+# Si usas SQLite localmente para pruebas, ignora estos archivos
+*.db
+*.sqlite3
+*.sqlite
+
+# --- Logs y Errores ---
+# Gunicorn y Uvicorn pueden generar logs
+*.log
+access.log
+error.log
+
+# --- IDEs y Editores ---
+.vscode/
+.idea/
+
+# --- Sistema Operativo (Windows y Mac) ---
+# Como vas a Mac, es vital ignorar .DS_Store
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+#
